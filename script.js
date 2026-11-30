@@ -74,14 +74,12 @@ const recommendationItems = [
     subtitle:'Faculty Recommendation',
     image:null,
     pdf:'assets/recommendations/LOR_Group1_Avirineni_Jaidev_Chowdary (1).pdf',
-    docx:'assets/recommendations/NUS-Faculty-Recommendation-Editable.docx'
   },
   {
     title:'HEAL',
     subtitle:'Recommendation',
     image:null,
     pdf:'assets/recommendations/HEAL Letter.pdf',
-    docx:'assets/recommendations/HEAL-Recommendation-Editable.docx'
   }
 ];
 
@@ -204,7 +202,6 @@ function renderRecommendations() {
       ${item.image ? `<img src="${item.image}" alt="${item.title} recommendation preview" loading="lazy">` : `<div class="document-preview"><span>${item.title}<br>${item.subtitle}</span></div>`}
       <div class="recommendation-actions">
         <a href="${item.pdf}" target="_blank" rel="noopener">OPEN PDF ↗</a>
-        <a href="${item.docx}" target="_blank" rel="noopener">OPEN DOCX ↗</a>
       </div>
     </article>
   `).join('');
