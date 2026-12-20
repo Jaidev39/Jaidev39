@@ -1,31 +1,15 @@
 
 const repos = [
-  ['AI-mario-APP','AI / web build','https://github.com/Jaidev39/AI-mario-APP'],
-  ['page-club-reflections-hub-72','Community / web','https://github.com/Jaidev39/page-club-reflections-hub-72'],
-  ['advanced-website','Web development','https://github.com/Jaidev39/advanced-website'],
-  ['AI-PING-PONG','Computer vision / game','https://github.com/Jaidev39/AI-PING-PONG'],
-  ['AI-MARIO-GAME','AI / game','https://github.com/Jaidev39/AI-MARIO-GAME'],
+  ['page-club-reflections-hub-72','Community product','https://github.com/Jaidev39/page-club-reflections-hub-72'],
   ['AI-OBJECT-FINDER','Computer vision','https://github.com/Jaidev39/AI-OBJECT-FINDER'],
-  ['AI-VIDEO-SURVILENCE','Computer vision','https://github.com/Jaidev39/AI-VIDEO-SURVILENCE'],
-  ['AI-BABY-MONINTERING-APP','Computer vision / monitoring','https://github.com/Jaidev39/AI-BABY-MONINTERING-APP'],
-  ['Real-Time-Image-Detection','Computer vision','https://github.com/Jaidev39/Real-Time-Image-Detection'],
-  ['Real-Time-Object-Identification','Computer vision','https://github.com/Jaidev39/Real-Time-Object-Identification'],
-  ['OBJECT-DETECTION-ON-IMAGES','Computer vision','https://github.com/Jaidev39/OBJECT-DETECTION-ON-IMAGES'],
-  ['OBJECT-DETECTOR','Computer vision','https://github.com/Jaidev39/OBJECT-DETECTOR'],
-  ['AI-DJ-','AI / creative app','https://github.com/Jaidev39/AI-DJ-'],
-  ['AI-DJ-APP','AI / audio','https://github.com/Jaidev39/AI-DJ-APP'],
-  ['AI-DJ-MUSIC-WEB-APP','AI / web app','https://github.com/Jaidev39/AI-DJ-MUSIC-WEB-APP'],
-  ['FONT-MAINPULATOR','Creative coding','https://github.com/Jaidev39/FONT-MAINPULATOR'],
+  ['AI-PING-PONG','Gesture-controlled game','https://github.com/Jaidev39/AI-PING-PONG'],
+  ['AI-mario-APP','AI / interactive web','https://github.com/Jaidev39/AI-mario-APP'],
+  ['advanced-website','Web development','https://github.com/Jaidev39/advanced-website'],
+  ['AI-DJ-MUSIC-WEB-APP','AI / audio web app','https://github.com/Jaidev39/AI-DJ-MUSIC-WEB-APP'],
   ['realTimeDrawing','Creative coding','https://github.com/Jaidev39/realTimeDrawing'],
-  ['REAL-TIME-DRAWING','Creative coding','https://github.com/Jaidev39/REAL-TIME-DRAWING'],
-  ['FONT-MANIPULATER','Creative coding','https://github.com/Jaidev39/FONT-MANIPULATER'],
   ['CASE-STUDY','Analysis / case study','https://github.com/Jaidev39/CASE-STUDY'],
-  ['real-time-image-identification-using-mobile-net','MobileNet / CV','https://github.com/Jaidev39/real-time-image-identification-using-mobile-net'],
-  ['real-time-image-identification-app','Real-time CV app','https://github.com/Jaidev39/real-time-image-identification-app'],
-  ['REAL-TIME-IMAGE-IDENTIFIER','Computer vision','https://github.com/Jaidev39/REAL-TIME-IMAGE-IDENTIFIER'],
-  ['FILTER-WEB-APP-JAIDEV','Web / camera filters','https://github.com/Jaidev39/FILTER-WEB-APP-JAIDEV'],
-  ['Filter-web-app','Web / camera filters','https://github.com/Jaidev39/Filter-web-app'],
-  ['filter-app','Web / camera filters','https://github.com/Jaidev39/filter-app']
+  ['AI-VIDEO-SURVILENCE','Computer vision','https://github.com/Jaidev39/AI-VIDEO-SURVILENCE'],
+  ['Real-Time-Image-Detection','Computer vision','https://github.com/Jaidev39/Real-Time-Image-Detection']
 ];
 
 const proofItems = [
@@ -33,7 +17,7 @@ const proofItems = [
   {title:'YIP / IIT Kharagpur', subtitle:'Official Certificate of Appreciation · 2023', description:'IIT Kharagpur certificate recognising active participation and contribution to the Young Innovators Program 2023.', image:null, document:'assets/evidence/YIP_IIT_Kharagpur_Official_Certificate.pdf', linkLabel:'OPEN OFFICIAL YIP CERTIFICATE ↗'},
   {title:'Rural Pulsars · IIT Kharagpur', subtitle:'Project appreciation artifact', description:'Supporting appreciation page for the Rural Pulsars team and smart-village project. The team’s fourth-place result is described separately in the project entry.', image:'assets/evidence/certificate-04.jpg', document:'assets/evidence/certificate-04.jpg', linkLabel:'VIEW IIT APPRECIATION ↗'},
   {title:'GQMC', subtitle:'Silver Honour', description:'International final-round recognition with a Silver Honour, placing among the top 1% of participants.', image:'assets/evidence/gqmc-2026-silver-honour.jpg', document:'assets/evidence/gqmc-2026-silver-honour.jpg'},
-  {title:'NUS AI Internship', subtitle:'AI / Data Analytics · Faculty recommendation', description:'Worked with the IBM Telco Customer Churn dataset and compared seven models. The tuned XGBoost model reached 0.846 ROC-AUC; K-means identified a 1,525-customer high-risk segment.', image:null, document:'assets/recommendations/LOR_Group1_Avirineni_Jaidev_Chowdary (1).pdf', linkLabel:'OPEN FACULTY RECOMMENDATION ↗', caseStudy:'nus-churn'},
+  {title:'NUS AI Internship', subtitle:'AI / Data Analytics · Faculty recommendation', description:'Compared seven models on the IBM Telco Customer Churn dataset: tuned XGBoost reached 0.846 ROC-AUC, while K-means identified a separate 1,525-customer high-risk segment.', image:null, document:'assets/recommendations/LOR_Group1_Avirineni_Jaidev_Chowdary (1).pdf', linkLabel:'OPEN FACULTY RECOMMENDATION ↗', caseStudy:'nus-churn'},
   {title:'Plaksha YDS', subtitle:'Programme completion', description:'Completed the Young Data Scientists programme in data science and quantitative analysis.', image:'assets/evidence/plaksha-yds-certificate.jpg', document:'assets/evidence/plaksha-yds-certificate.jpg'},
   {title:'PAN IIT Summit', subtitle:'Original Library certificate scan', description:'Clean full-page scan of the original Certificate of Appreciation for contributions to the Quantum, AI & Semiconductor summit.', image:'assets/evidence/pan-iit-summit-2026-original.jpg', document:'assets/evidence/pan-iit-summit-2026-original.jpg', linkLabel:'VIEW ORIGINAL CERTIFICATE ↗'},
   {title:'SignSethu', subtitle:'Publicly released on Google Play', description:'Indian Sign Language-to-Telugu accessibility app built with MediaPipe and TensorFlow Lite, trained on 500 self-collected samples and deployed on Google Play.', image:null, document:'https://play.google.com/store/apps/developer?id=AVIRINENI+JAIDEV+CHOWDARY', linkLabel:'OPEN GOOGLE PLAY ↗'}
@@ -213,10 +197,10 @@ function renderFeaturedEvidence() {
     {title:'Cognivance Inc. · International Internship Program', image:null, doc:'assets/evidence/Cognivance_International_Internship_Completion_Certificate.pdf', label:'OPEN INTERNSHIP CERTIFICATE ↗', note:'200-hour international programme in AI, Machine Learning, DeepTech & Business Innovation. Selected for a 15-student cohort from an initial pool of 350 participants.', prominent:true},
     {title:'YIP / IIT Kharagpur · Official Certificate', image:null, doc:'assets/evidence/YIP_IIT_Kharagpur_Official_Certificate.pdf', label:'OPEN OFFICIAL YIP CERTIFICATE ↗', note:'Certificate of Appreciation for active participation and contribution to YIP 2023.'},
     {title:'Rural Pulsars · IIT Kharagpur Appreciation', image:'assets/evidence/certificate-04.jpg', doc:'assets/evidence/certificate-04.jpg', label:'VIEW IIT APPRECIATION ↗', note:'Separate appreciation artifact for the Rural Pulsars project; the team’s fourth-place result is described in the RuralConnect project feature.'},
-    {title:'NUS AI Internship', image:null, doc:'assets/recommendations/LOR_Group1_Avirineni_Jaidev_Chowdary (1).pdf', label:'OPEN FACULTY RECOMMENDATION ↗', note:'Direct faculty recommendation evidence.'},
+    {title:'NUS AI Internship', image:null, doc:'assets/recommendations/LOR_Group1_Avirineni_Jaidev_Chowdary (1).pdf', label:'OPEN FACULTY RECOMMENDATION ↗', note:'0.846 ROC-AUC (XGBoost) & 1,525-customer high-risk segment (K-means), shown as separate model and clustering results.'},
     {title:'GQMC Silver Honour', image:'assets/evidence/gqmc-2026-silver-honour.jpg', doc:'assets/evidence/gqmc-2026-silver-honour.jpg'},
     {title:'Plaksha YDS', image:'assets/evidence/plaksha-yds-certificate.jpg', doc:'assets/evidence/plaksha-yds-certificate.jpg'},
-    {title:'PAN IIT Summit · Original Library Scan', image:'assets/evidence/pan-iit-summit-2026-original.jpg', doc:'assets/evidence/pan-iit-summit-2026-original.jpg', label:'VIEW ORIGINAL CERTIFICATE ↗', note:'Clean full-page scan checked against the original held in your Library; the old redacted variants are no longer linked.'}
+    {title:'PAN IIT Summit · Original Library Scan', image:'assets/evidence/pan-iit-summit-2026-original.jpg', doc:'assets/evidence/pan-iit-summit-2026-original.jpg', label:'VIEW ORIGINAL CERTIFICATE ↗', note:'Certificate of Appreciation for student contributions to the PAN IIT Summit 2026 (Quantum, AI & Semiconductor), issued by the AP State Quantum Mission.'}
   ];
   el.innerHTML = featured.map(item => `
     <article class="evidence-feature ${item.prominent ? 'evidence-feature-prominent' : ''}" data-tilt data-reveal>
