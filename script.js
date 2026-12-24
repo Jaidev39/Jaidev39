@@ -1,12 +1,12 @@
 
 const repos = [
-  ['page-club-reflections-hub-72','Community product','https://github.com/Jaidev39/page-club-reflections-hub-72'],
+  ['page-club-reflections-hub-72','Community product','https://jaidev39.github.io/Jaidev39/#page-club-impact'],
   ['AI-OBJECT-FINDER','Computer vision','https://github.com/Jaidev39/AI-OBJECT-FINDER'],
   ['AI-PING-PONG','Gesture-controlled game','https://github.com/Jaidev39/AI-PING-PONG'],
-  ['AI-mario-APP','AI / interactive web','https://github.com/Jaidev39/AI-mario-APP'],
+  ['AI-mario-APP','AI / interactive web','https://github.com/Jaidev39/AI-MARIO-GAME'],
   ['advanced-website','Web development','https://github.com/Jaidev39/advanced-website'],
   ['AI-DJ-MUSIC-WEB-APP','AI / audio web app','https://github.com/Jaidev39/AI-DJ-MUSIC-WEB-APP'],
-  ['realTimeDrawing','Creative coding','https://github.com/Jaidev39/realTimeDrawing'],
+  ['realTimeDrawing','Creative coding','https://github.com/Jaidev39/REAL-TIME-DRAWING'],
   ['CASE-STUDY','Analysis / case study','https://github.com/Jaidev39/CASE-STUDY'],
   ['AI-VIDEO-SURVILENCE','Computer vision','https://github.com/Jaidev39/AI-VIDEO-SURVILENCE'],
   ['Real-Time-Image-Detection','Computer vision','https://github.com/Jaidev39/Real-Time-Image-Detection']
@@ -30,7 +30,7 @@ const researchItems = [
     area:'Generative AI · Financial Risk',
     summary:'Builds a three-part framework for scenario generation, adversarial stress amplification, and risk propagation using historical financial indicators to synthesize severe, previously unobserved risk states.',
     methods:'GAN scenario generation · adversarial perturbation · systemic risk modeling',
-    findings:'Reported results include 19.4% stress-loss blind spots and a 0.79 diversity score in the scenario-generation evaluation.',
+    findings:'Reported results include 19.4% avg portfolio loss and a 0.79 diversity score in the scenario-generation evaluation.',
     contribution:'Framed the architecture and experiments for dynamic adversarial stress synthesis.',
     document:'research/automated-adversarial-stress-testing.docx',
     preview:null,
@@ -45,7 +45,7 @@ const researchItems = [
     methods:'Policy learning · liquidity-aware reward · trade optimization',
     findings:'The study compares learned execution against TWAP, VWAP, and Almgren–Chriss benchmarks in simulated limit-order-book environments.',
     contribution:'Designed the trade-execution framing and quantitative experiment structure for the study.',
-    document:'research/liquidity-weighted-optimal-trade-execution.pdf',
+    document:'https://www.propulsiontechjournal.com/index.php/journal/article/view/10595',
     preview:null,
     articleUrl:'https://www.propulsiontechjournal.com/index.php/journal/article/view/10595',
     journalUrl:'https://propulsiontechjournal.com/index.php/journal/issue/view/33'
@@ -345,7 +345,7 @@ const caseStudyData = {
       ['Limitations','The study is simulation-based. It does not establish live-market profitability or execution superiority.']
     ],
     tags:['Reinforcement learning','Trade execution','Liquidity','TWAP','VWAP','Almgren–Chriss'],
-    links:[['Journal article','https://www.propulsiontechjournal.com/index.php/journal/article/view/10595'],['Research paper','research/liquidity-weighted-optimal-trade-execution.pdf']]
+    links:[['Journal article','https://www.propulsiontechjournal.com/index.php/journal/article/view/10595'],['Research paper','https://www.propulsiontechjournal.com/index.php/journal/article/view/10595']]
   }
 };
 
@@ -388,7 +388,7 @@ const projectData = {
     intro:'A web application supporting a reading initiative through dedicated sections, routes, and gallery experiences.',
     details:[['Stack','React and TypeScript.'],['Purpose','Organises reading-program reflections and community experiences.'],['Product design','Dedicated sections, navigation routes, and gallery interfaces.']],
     tags:['React','TypeScript','Community','Web application'],
-    links:[['GitHub repository','https://github.com/Jaidev39/page-club-reflections-hub-72']]
+    links:[['GitHub repository','https://jaidev39.github.io/Jaidev39/#page-club-impact']]
   },
   'real-time-detection':{
     eyebrow:'COMPUTER VISION · REAL-TIME SYSTEMS',
